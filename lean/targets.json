@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-125423-F2A2-GordonGamePrimeCyclicWinningReplyCounts",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "0a89c80ce492f9eb0da0861bcc1e04ad1890a9982990c2f59a093324bb624690",
+      "source": {
+        "revision": "4c762d83007c8386f90513ad4148a341c9ffbaac",
+        "path": "README.md",
+        "sha256": "86b786ae7e0a694b1546e7d397d796c5d2a1fcad943323739ef2cac318103e1f",
+        "authors": [
+          "Tong Niu"
+        ],
+        "locator": "Page 7, Section 5.2, normalized Black replies",
+        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "After normalizing White's first step to one, the numbers of winning replies for Black at primes $7,11,13,17,19$ are respectively $2,7,7,12,16$.",
+          "title": "Winning Black replies after normalized prime cyclic openings",
+          "value": "The reply counts record the exact finite data and their drop in proportion between orders eleven and thirteen."
+        },
+        "zh": {
+          "statement": "将白方首步归一为一后，对素数 $7,11,13,17,19$，黑方必胜应手数依次为 $2,7,7,12,16$。",
+          "title": "素数阶循环 Gordon 游戏归一开局后的黑方必胜应手数",
+          "value": "这些应手数给出确切的有限数据，也显示十一阶至十三阶时的应手比例下降。"
+        }
+      }
+    }
+  }
 }
