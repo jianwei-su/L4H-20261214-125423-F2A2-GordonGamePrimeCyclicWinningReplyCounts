@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "七阶为最小测试值，二十三阶未被加入此计数。",
+      "clause": "source-claim",
+      "conclusion": "五个集合基数依次为二、七、七、十二、十六。",
+      "definitions": "固定白方先走一，黑方应手后测试下一方是否无胜策。",
+      "dependencies": "应手后更新位置与步长两集合，剩余递归深度足够。",
+      "hypotheses": "初始位置零和一已访问，步长一已经使用。",
+      "nonvacuity": "素数模群中任意非零首步都能由单位乘法送到一。",
+      "quantifiers": "分别计算七、十一、十三、十七和十九阶的合法制胜应手集合。",
+      "scope_and_credit": "第七页归一化统计与二十三阶仅报告胜负的结果区分。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0dc75eab324ee2ab14a2a1a2f2a42db07d09b3af10cb2b0aeacb5832d4365f35",
+  "repository": "lean4human/L4H-20261214-125423-F2A2-GordonGamePrimeCyclicWinningReplyCounts",
+  "reviewer_operation": "site-review-TwjnpjhTuC-8ULJzrSbs5tfBEjLD4GSbHZahIqIwLkw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "分别计算七、十一、十三、十七和十九阶的合法制胜应手集合。固定白方先走一，黑方应手后测试下一方是否无胜策。初始位置零和一已访问，步长一已经使用。五个集合基数依次为二、七、七、十二、十六。七阶为最小测试值，二十三阶未被加入此计数。素数模群中任意非零首步都能由单位乘法送到一。应手后更新位置与步长两集合，剩余递归深度足够。第七页归一化统计与二十三阶仅报告胜负的结果区分。",
+  "source_digest": "86b786ae7e0a694b1546e7d397d796c5d2a1fcad943323739ef2cac318103e1f",
+  "target_id": "proposition"
+}
