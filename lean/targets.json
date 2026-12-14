@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "0a89c80ce492f9eb0da0861bcc1e04ad1890a9982990c2f59a093324bb624690",
-      "source": {
-        "revision": "4c762d83007c8386f90513ad4148a341c9ffbaac",
-        "path": "README.md",
-        "sha256": "86b786ae7e0a694b1546e7d397d796c5d2a1fcad943323739ef2cac318103e1f",
-        "authors": [
-          "Tong Niu"
-        ],
-        "locator": "Page 7, Section 5.2, normalized Black replies",
-        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026."
-      },
       "reading": {
         "en": {
           "statement": "After normalizing White's first step to one, the numbers of winning replies for Black at primes $7,11,13,17,19$ are respectively $2,7,7,12,16$.",
@@ -35,7 +23,43 @@
           "title": "素数阶循环 Gordon 游戏归一开局后的黑方必胜应手数",
           "value": "这些应手数给出确切的有限数据，也显示十一阶至十三阶时的应手比例下降。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Check the original order and inclusivity of each finite range. Terminal means the next player has no legal move.",
+        "correspondence": {
+          "conclusion": "After normalizing White's first step to one, the numbers of winning replies for Black at primes $7,11,13,17,19$ are respectively $2,7,7,12,16$.",
+          "correspondence": "The reply counts record the exact finite data and their drop in proportion between orders eleven and thirteen.",
+          "definitions": "The file gives the legal steps and finite minimax definition, with the stated group and parameters.",
+          "hypotheses": "Use the finite group with the stated order or multiplication. In the Gordon game White starts at the identity. Both the new position and the step must be unused. A player who cannot move loses.",
+          "reviewer": "site-review-TwjnpjhTuC-8ULJzrSbs5tfBEjLD4GSbHZahIqIwLkw",
+          "scope": "Page 7, Section 5.2, normalized Black replies",
+          "source_statement": "automorphism"
+        },
+        "dependencies": "Lean and Mathlib finite sets, finite types and natural number arithmetic.",
+        "domains": "Finite groups represented by tables or explicit finite operations. Cyclic groups are additive residue groups.",
+        "evidence": {
+          "audit_sha256": "7d64aa6c671044d7459883bd640321160230e660ac454b14ec5bb1b513f838bb",
+          "owner_pull_request": 1,
+          "proposal_sha256": "0dc75eab324ee2ab14a2a1a2f2a42db07d09b3af10cb2b0aeacb5832d4365f35"
+        },
+        "nonvacuity": "The concrete groups and game starts exist for each specified order. The prime conjecture includes every prime past five.",
+        "preparer": "site-publication-4c762d83007c8386f90513ad4148a341c9ffbaac",
+        "reviewer": "site-review-TwjnpjhTuC-8ULJzrSbs5tfBEjLD4GSbHZahIqIwLkw",
+        "source_sha256": "86b786ae7e0a694b1546e7d397d796c5d2a1fcad943323739ef2cac318103e1f",
+        "target_digest": "0a89c80ce492f9eb0da0861bcc1e04ad1890a9982990c2f59a093324bb624690"
+      },
+      "source": {
+        "authors": [
+          "Tong Niu"
+        ],
+        "locator": "Page 7, Section 5.2, normalized Black replies",
+        "path": "README.md",
+        "prior_credit": "Tong Niu, study of the Gordon game on small finite groups, first arXiv edition, December 2026.",
+        "revision": "4c762d83007c8386f90513ad4148a341c9ffbaac",
+        "sha256": "86b786ae7e0a694b1546e7d397d796c5d2a1fcad943323739ef2cac318103e1f"
+      },
+      "state": "ready",
+      "target_digest": "0a89c80ce492f9eb0da0861bcc1e04ad1890a9982990c2f59a093324bb624690"
     }
   }
 }
