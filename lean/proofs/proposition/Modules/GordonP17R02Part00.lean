@@ -1,4 +1,4 @@
-import GordonPrimeCore
+import GordonPrimeKernel
 
 namespace GordonPrime
 

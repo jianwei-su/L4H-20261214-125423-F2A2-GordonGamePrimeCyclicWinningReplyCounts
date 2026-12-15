@@ -1,4 +1,4 @@
-import GordonPrimeCore
+import GordonP17R10Part02
 
 namespace GordonPrime
 
