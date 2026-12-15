@@ -10,9 +10,9 @@ import GordonP19R10Part13
 import GordonP19R11Part13
 import GordonP19R12Part13
 import GordonP19R13Part14
-import GordonP19R14Part13
-import GordonP19R15Part13
-import GordonP19R16Part13
+import GordonP19R14Part13Shard03
+import GordonP19R15Part13Shard02
+import GordonP19R16Part13Shard01
 import GordonP19R17Part14
 
 namespace GordonPrime

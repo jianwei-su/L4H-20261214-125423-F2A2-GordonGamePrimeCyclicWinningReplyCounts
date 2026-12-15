@@ -1,4 +1,4 @@
-import GordonP19R17Part13
+import GordonP19R17Part13Shard03
 
 namespace GordonPrime
 
@@ -71,10 +71,6 @@ theorem s19_17_1173 : (State.ofMasks 19 15 393218).wins 16 = true :=
 theorem s19_17_1174 : (State.ofMasks 19 7 131074).wins 17 = false :=
   State.loseWith (fuel := 16) [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18]
     (by decide +kernel) ⟨s19_17_53, s19_17_143, s19_17_197, s19_17_283, s19_17_377, s19_17_462, s19_17_556, s19_17_616, s19_17_701, s19_17_772, s19_17_863, s19_17_931, s19_17_1008, s19_17_1105, s19_17_1173, trivial⟩
-
-end GordonPrime
-
-namespace GordonPrime
 
 theorem reply19_17 : reply 19 17 = true := by
   have hs : replyState 19 17 = State.ofMasks 19 7 131074 := rfl
